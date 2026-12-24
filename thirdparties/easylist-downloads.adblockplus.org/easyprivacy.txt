@@ -7780,6 +7780,7 @@ omni.soundestlink.com$image
 ||finalleague.com^
 ||finaloptics.com^
 ||financefear.com^
+||financegrab.com^
 ||financepunch.com^
 ||findcalculator.com^
 ||findpenny.com^
@@ -7837,6 +7838,7 @@ omni.soundestlink.com$image
 ||flysupercars.com^
 ||flyyoung.net^
 ||focalvocabulary.com^
+||focusedrider.com^
 ||focusfitwear.com^
 ||folderplan.com^
 ||followborder.com^
@@ -9164,6 +9166,7 @@ omni.soundestlink.com$image
 ||smoggysongs.com^
 ||smoggystation.com^
 ||smoketester.com^
+||snackmittens.com^
 ||snacksalive.com^
 ||snacktoken.com^
 ||snakenecklace.com^
@@ -9236,6 +9239,7 @@ omni.soundestlink.com$image
 ||spicesonwheels.com^
 ||spicevikings.com^
 ||spicyframes.com^
+||spicyprints.com^
 ||spiffymachine.com^
 ||spirebaboon.com^
 ||spiredevelop.com^
